@@ -79,3 +79,42 @@ April 1–30, 2025.
 ## Project Objective
 
 To apply Python programming and relational database technologies to automate production planning, improve resource allocation, and support production scheduling decisions.
+## Installation and Usage
+
+### Requirements
+
+- Python 3.9+
+- PostgreSQL
+- psycopg2-binary
+
+### Installation
+
+Install the required Python package:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Database Configuration
+
+Create environment variables using the `.env.example` file as a reference.
+
+Configure the following parameters:
+
+- PGDATABASE
+- PGUSER
+- PGPASSWORD
+- PGHOST
+- PGPORT
+
+Do not publish database credentials or private configuration files.
+
+### Running the Project
+
+After configuring the PostgreSQL connection and preparing the required database tables, run:
+
+```bash
+python analyze_db.py
+```
+
+The script generates four CSV reports containing MRP and CRP planning results.
