@@ -13,13 +13,13 @@ OUTPUT_DIR = Path(__file__).resolve().parent #путь где все сохра�
 VARIANT_LABEL = "Вариант 15" 
 
 
-DB_CONFIG = {
-    "dbname": "postgres",
-    "user": "postgres",
-    "password": "Alisastudent",
-    "host": "localhost",
-    "port": "5432",
-}
+#DB_CONFIG = {
+ #   "dbname": " ",
+  #  "user": " ",
+   # "password": " ",
+    #"host": " ",
+   # "port": " ",
+#}
 
 
 def get_all_dates(): #функция возвращает список всех дат апреля с 01 по 30
